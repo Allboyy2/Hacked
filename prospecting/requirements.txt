@@ -1,0 +1,5 @@
+# Dépendances du module de prospection.
+# anthropic est déjà présent sur ton bot ; listé ici pour référence.
+anthropic>=0.40
+# python-telegram-bot uniquement si tu utilises ptb_adapter.py.
+# python-telegram-bot>=20

@@ -1,0 +1,5 @@
+# Données de pipeline en production : propres à ton serveur, jamais versionnées.
+data/pipeline.json
+data/*.tmp
+__pycache__/
+*.pyc
